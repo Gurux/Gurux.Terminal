@@ -6,8 +6,8 @@
     <Authors>Gurux Ltd</Authors><Company>Gurux Ltd</Company><Description>Avalonia settings editor for Gurux Terminal media.</Description><PackageLicenseExpression>GPL-2.0-only</PackageLicenseExpression><PackageReadmeFile>README.md</PackageReadmeFile>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="Avalonia" Version="12.1.6" />
-    <PackageReference Include="Gurux.Terminal" Version="9.0.2611.1801" />
+    <PackageReference Include="Avalonia" Version="12.2.1" />
+    <PackageReference Include="Gurux.Terminal" Version="9.0.2611.1803" />
   </ItemGroup>
 
   <PropertyGroup>
@@ -19,7 +19,7 @@
     <GuruxSerialAvaloniaVersion Condition="'$(GuruxSerialAvaloniaVersion)' == ''">9.0.2611.1803</GuruxSerialAvaloniaVersion>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="Gurux.Serial.Avalonia" Version="$(GuruxSerialAvaloniaVersion)" />
+    <PackageReference Include="Gurux.Serial.Avalonia" Version="9.0.2611.2501" />
   </ItemGroup>
   <ItemGroup>
     <None Update="README.md" Pack="true" PackagePath="/" />
@@ -29,6 +29,6 @@
     <EmbeddedResource Remove="Tests/**;tests/**" />
   </ItemGroup>
   <ItemGroup>
-    <PackageReference Include="Gurux.Common" Version="$(GuruxCommonVersion)" />
+    <PackageReference Include="Gurux.Common" Version="9.0.2612.1001" />
   </ItemGroup>
 </Project>

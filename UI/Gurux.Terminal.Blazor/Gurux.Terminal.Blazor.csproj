@@ -9,8 +9,8 @@
   <ItemGroup>
     <Compile Remove="Tests/**/*.cs" />
     <None Include="README.md" Pack="true" PackagePath="/" />
-    <PackageReference Include="Gurux.UI.Components" Version="4.0.2611.1801" />
-    <PackageReference Include="Gurux.Terminal" Version="9.0.2611.1801" />
+    <PackageReference Include="Gurux.UI.Components" Version="4.0.2612.902" />
+    <PackageReference Include="Gurux.Terminal" Version="9.0.2611.1803" />
   </ItemGroup>
 
   <PropertyGroup>
@@ -22,7 +22,7 @@
     <GuruxSerialBlazorVersion Condition="'$(GuruxSerialBlazorVersion)' == ''">9.0.2611.1803</GuruxSerialBlazorVersion>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="Gurux.Serial.Blazor" Version="$(GuruxSerialBlazorVersion)" />
+    <PackageReference Include="Gurux.Serial.Blazor" Version="9.0.2611.2501" />
   </ItemGroup>
   <ItemGroup>
     <None Include="../../Development/GXTerminal.png" Pack="true" PackagePath="/" />
@@ -31,6 +31,6 @@
     <EmbeddedResource Remove="Tests/**;tests/**" />
   </ItemGroup>
   <ItemGroup>
-    <PackageReference Include="Gurux.Common" Version="$(GuruxCommonVersion)" />
+    <PackageReference Include="Gurux.Common" Version="9.0.2612.1001" />
   </ItemGroup>
 </Project>

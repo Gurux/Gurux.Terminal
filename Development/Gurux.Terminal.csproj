@@ -32,8 +32,8 @@
     <EmbeddedResource Include="Properties/Resources.resx" />
   </ItemGroup>
   <ItemGroup>
-    <PackageReference Include="Gurux.Common" Version="$(GuruxCommonVersion)" />
-    <PackageReference Include="Gurux.Serial" Version="$(GuruxSerialVersion)" />
+    <PackageReference Include="Gurux.Common" Version="9.0.2612.1001" />
+    <PackageReference Include="Gurux.Serial" Version="9.0.2612.1001" />
   </ItemGroup>
   <ItemGroup>
     <EmbeddedResource Include="GXTerminal.png" LogicalName="Gurux.Terminal.MediaIcon.png" />
